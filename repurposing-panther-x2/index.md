@@ -9,7 +9,7 @@ draft: false
 
 # Repurposing a Panther X2 Helium Miner: Running Armbian on a Dead Crypto Box
 
-![Armbian first boot on the Panther X2](armbian.png)
+![Armbian first boot on the Panther X2](/blog/repurposing-panther-x2/armbian.png)
 
 I bought a Panther X2 when Helium was still making sense. It sat on a shelf earning fractions of a cent per day, then eventually just sat on a shelf. When Helium's economics collapsed I was left with a small black box that was drawing power and doing nothing.
 
@@ -34,8 +34,8 @@ Before doing anything, it's worth understanding the hardware:
 
 The board is manufactured by [BROWAN](https://www.browan.com/), a Taiwanese IoT hardware company. The `H1GW` designation stands for Helium 1 Gateway. It's a real piece of hardware built for a real purpose — it just happens that the purpose is no longer economically viable.
 
-![PCB top side showing BROWAN H1GW V04 board with RK3566 under heatsink, SD slot, USB ports, Ethernet, and mini PCIe LoRa module](IMG_9107.jpg)
-![Close-up of mini PCIe LoRa concentrator card with dried thermal paste](IMG_9109.jpg)
+![PCB top side showing BROWAN H1GW V04 board with RK3566 under heatsink, SD slot, USB ports, Ethernet, and mini PCIe LoRa module](/blog/repurposing-panther-x2/IMG_9107.jpg)
+![Close-up of mini PCIe LoRa concentrator card with dried thermal paste](/blog/repurposing-panther-x2/IMG_9109.jpg)
 
 ---
 
