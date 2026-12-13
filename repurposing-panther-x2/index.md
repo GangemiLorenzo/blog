@@ -82,7 +82,7 @@ The good news: you don't need SD boot. There's a simpler way.
 
 Since the device was still running and I had SSH with full sudo, I could write directly to the eMMC from my Mac — streaming the Armbian image over the network while the device was live.
 
-First, I found a community Armbian build compiled specifically for the Panther X2 by [lintao1890](https://github.com/lintao1890/panther-x2-armbian). Without his work, none of this would have been possible — he built and maintains pre-compiled Armbian images for this exact board, since the Panther X2 isn't in the official Armbian tree. Big thanks to him. Grab the image from their [releases page](https://github.com/lintao1890/panther-x2-armbian/releases).
+First, I found a community Armbian build compiled specifically for the Panther X2 by [lintao1890](https://github.com/lintao1890/panther-x2-armbian). Without his work, none of this would have been possible — he built and maintains pre-compiled Armbian images for this exact board, since the Panther X2 isn't in the official Armbian tree. Big thanks to him. Grab the image from his [releases page](https://github.com/lintao1890/panther-x2-armbian/releases).
 
 ```bash
 curl -L -o Armbian_24.2.0_rockchip_panther-x2_jammy_6.1.74_server_2024.01.22.img.gz \
