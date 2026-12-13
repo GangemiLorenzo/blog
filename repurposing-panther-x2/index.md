@@ -54,11 +54,14 @@ A few things to know about this command:
 - 32 GB of eMMC compresses down to about 3.8 GB
 - It takes around 40 minutes — the bottleneck is eMMC read speed and gzip CPU on the RK3566, not your network
 
-To restore later if needed:
+To restore later, stream the backup back over SSH, the same way Step 3 writes Armbian:
 
 ```bash
-gunzip -c emmc_backup_panther_x2.img.gz | sudo dd of=/dev/rdiskX bs=4m
+gunzip -c emmc_backup_panther_x2.img.gz \
+  | ssh root@<ip> 'dd of=/dev/mmcblk0 bs=4M conv=fsync'
 ```
+
+This writes over the eMMC of the running box, so it works only while the box still boots Linux and you can reach it over SSH. On Armbian you log in as `root`. On the original firmware, use `admin@<ip>` and `sudo dd` instead.
 
 ---
 
