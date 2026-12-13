@@ -7,8 +7,6 @@ tags: [hardware, linux, armbian, arm, homelab]
 draft: false
 ---
 
-# Repurposing a Panther X2 Helium Miner: Running Armbian on a Dead Crypto Box
-
 ![Armbian first boot on the Panther X2](/blog/repurposing-panther-x2/armbian.png)
 
 I bought a Panther X2 when Helium was still making sense. It sat on a shelf earning fractions of a cent per day, then eventually just sat on a shelf. When Helium's economics collapsed I was left with a small black box that was drawing power and doing nothing.
