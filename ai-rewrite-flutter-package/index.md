@@ -2,6 +2,7 @@
 title: "I Let AI Rewrite My Flutter Package"
 summary: "I let AI rewrite my old Flutter package. It got much faster, but some of the mistakes were hard to see."
 date: 2026-12-18
+ogImage: /blog/ai-rewrite-flutter-package/og.png
 locale: en
 tags: [flutter, ai, shaders, testing]
 draft: false

@@ -2,6 +2,8 @@
 title: "Repurposing a Panther X2 Helium Miner: Running Armbian on a Dead Crypto Box"
 summary: "How I turned a dead Helium miner into a capable ARM Linux server by flashing Armbian directly to eMMC over SSH."
 date: 2026-06-14
+updated: 2026-12-13
+ogImage: /blog/repurposing-panther-x2/og.png
 locale: en
 tags: [hardware, linux, armbian, arm, homelab]
 draft: false

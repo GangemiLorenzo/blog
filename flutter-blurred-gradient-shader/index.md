@@ -2,6 +2,7 @@
 title: "Blurred Gradients in Flutter With a Shader"
 summary: "Three ways to draw a soft, blurred gradient in Flutter, with working code: RadialGradient, a blur filter, and a fragment shader that needs no blur pass."
 date: 2026-12-18
+ogImage: /blog/flutter-blurred-gradient-shader/og.png
 locale: en
 tags: [flutter, shaders, gradients]
 draft: false
